@@ -1,0 +1,27 @@
+{
+  "name": "cimafranca_sia",
+  "version": "1.0.0",
+  "description": "activity",
+  "keywords": [
+    "sia",
+    "activity"
+  ],
+  "homepage": "https://github.com/cimafrancakc/Activity_SIA#readme",
+  "bugs": {
+    "url": "https://github.com/cimafrancakc/Activity_SIA/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cimafrancakc/Activity_SIA.git"
+  },
+  "license": "ISC",
+  "author": "Cimafranca, KC M.",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
